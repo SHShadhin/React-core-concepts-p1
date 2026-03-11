@@ -5,14 +5,66 @@ function App() {
 
   return (
     <>
-      
       <h1>React Core Concepts</h1>
+      <Salami occ='Eid ul fitr' amount= '5000'></Salami>
+      <Player name='Tamim' runs='5500'></Player>
+      <Player name='Mushfiq' runs='5000'></Player>
+      <Developer name="Shadhin"  tech="Python"></Developer>
+      <Developer name="Ashik" tech="Javascript"></Developer>
       <Person></Person>
       <Student></Student>
+
     </>
+  );
+}
+
+function Salami({occ, amount}) {
+  return (
+    <div
+      style={{
+        border: '5px solid teal',
+        borderRadius: '20px',
+        backgroundColor: 'goldenrod',
+        padding: '20px',
+        margin: '20px',
+      }}
+    >
+      <h2>Salami for : {occ} </h2>
+      <h2>Amount : {amount}</h2>
+    </div>
+  );
+}
+
+// const props = { "name": "Tamim","runs": "5500"} 
+// const { name, runs } = { "name": "Tamim", "runs": "5500" }  // destructuring
+
+function Player({name,runs}) {
+  // console.log(props)
+  return (
+    <div className='style'>
+      <h2>Name: {name} </h2>
+      <h3>Runs: {runs} </h3>
+    </div>
   )
 }
 
+
+function Developer(props) {
+  return (
+    <div
+      style={{
+        border: '5px solid teal',
+        borderRadius: '20px',
+        backgroundColor: 'goldenrod',
+        padding: '20px',
+        marginTop: '20px',
+      }}
+    >
+      <h2>Developer: {props.name} </h2>
+      <h3>Technology: {props.tech}</h3>
+    </div>
+  );
+}
 
 function Person() {
   const name = 'Shadhin'
