@@ -1,19 +1,29 @@
 
 import './App.css'
+import ToDo from './Todo';
 
 function App() {
+    const time = 50;
 
   return (
     <>
       <h1>React Core Concepts</h1>
-      <Salami occ='Eid ul fitr' amount= '5000'></Salami>
+      <ToDo
+        task="Create a simple webpage"
+        isDone={true}
+        time={time}></ToDo>
+      
+      <ToDo task="Learn React" isDone={false} ></ToDo>
+      <ToDo task="Revise JS" isDone={true} time='100'></ToDo> 
+
+      {/* <Salami occ='Eid ul fitr' amount= '5000'></Salami>
       <Player name='Tamim' runs='5500'></Player>
       <Player name='Mushfiq' runs='5000'></Player>
       <Developer name="Shadhin"  tech="Python"></Developer>
       <Developer name="Ashik" tech="Javascript"></Developer>
       <Person></Person>
       <Student></Student>
-
+       */}
     </>
   );
 }
