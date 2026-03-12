@@ -8,13 +8,10 @@ function App() {
   return (
     <>
       <h1>React Core Concepts</h1>
-      <ToDo
-        task="Create a simple webpage"
-        isDone={true}
-        time={time}></ToDo>
-      
-      <ToDo task="Learn React" isDone={false} ></ToDo>
-      <ToDo task="Revise JS" isDone={true} time='100'></ToDo> 
+      <ToDo task="Create a simple webpage" isDone={true} time={time}></ToDo>
+
+      <ToDo task="Learn React" isDone={false}></ToDo>
+      <ToDo task="Revise JS" isDone={true} time=""></ToDo>
 
       {/* <Salami occ='Eid ul fitr' amount= '5000'></Salami>
       <Player name='Tamim' runs='5500'></Player>
